@@ -7,9 +7,14 @@ de semaforos inteligentes.
 
 ## Tecnologias previstas
 
-- Linux
-- Docker
-- Docker Compose
-- Git
-- GitHub
-- GitHub Actions
+* Linux
+* Docker
+* Docker Compose
+* Git
+* GitHub
+* GitHub Actions
+
+
+
+Fecha de inicio del proyecto: 16 de diciembre de 2026.
+
