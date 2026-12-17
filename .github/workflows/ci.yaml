@@ -26,8 +26,11 @@ jobs:
       - name: Comprobar servidor web
         run: curl --fail http://127.0.0.1:8080/
 
-      - name: Comprobar datos del simulador
-        run: curl --fail http://127.0.0.1:8080/data/estado.json
+      - name: Descargar datos del simulador
+        run: curl --fail --silent --show-error http://127.0.0.1:8080/data/estado.json -o /tmp/estado.json
+
+      - name: Validar contenido del JSON
+        run: python3 validar_json.py /tmp/estado.json
 
       - name: Mostrar logs
         if: always()
