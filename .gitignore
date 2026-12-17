@@ -1,0 +1,4 @@
+data/estado.json
+data/estado.tmp
+__pycache__/
+*.pyc

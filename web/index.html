@@ -1,1 +1,55 @@
-<h1>Monitor de semaforos inteligentes</h1><p>Sistema de monitoreo operativo</p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor de semaforos inteligentes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Monitor de semáforos inteligentes</h1>
+        <p>Centro de operaciones y monitoreo</p>
+    </header>
+
+    <main>
+        <section class="resumen">
+            <div class="indicador ok">
+                <h2>Operativos</h2>
+                <span id="total-ok">--</span>
+            </div>
+
+            <div class="indicador warning">
+                <h2>Advertencias</h2>
+                <span id="total-warning">--</span>
+            </div>
+
+            <div class="indicador critical">
+                <h2>Críticos</h2>
+                <span id="total-critical">--</span>
+            </div>
+        </section>
+
+        <section class="informacion">
+            <p>Estado del monitoreo:
+                <strong id="estado-monitor">Inicializando</strong>
+            </p>
+            <p>Última actualización:
+                <span id="actualizacion">--</span>
+            </p>
+        </section>
+
+        <section id="semaforos" class="semaforos">
+        </section>
+
+    </main>
+
+    <footer>
+        Proyecto de Cloud Operations | Entorno simulado
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

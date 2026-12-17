@@ -1,8 +1,28 @@
 services:
   web:
-    image: nginx:alpine
+    build: ./web
+    image: monitor-web:1.0
     container_name: servidor-web
     ports:
       - "127.0.0.1:8080:80"
     volumes:
-      - ./web:/usr/share/nginx/html:ro
+      - ./data:/usr/share/nginx/html/data:ro
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:80/"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  simulator:
+    build: ./simulator
+    image: monitor-simulator:1.0
+    container_name: simulador-semaforos
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,time,sys; sys.exit(0 if time.time()-os.path.getmtime('/app/data/estado.json') < 15 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
