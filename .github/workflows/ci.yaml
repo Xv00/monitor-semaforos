@@ -27,7 +27,7 @@ jobs:
         run: curl --fail http://127.0.0.1:8080/
 
       - name: Comprobar datos del simulador
-        run: curl --fail http://127.0.0.1:8080/data/noexiste.json
+        run: curl --fail http://127.0.0.1:8080/data/estado.json
 
       - name: Mostrar logs
         if: always()
