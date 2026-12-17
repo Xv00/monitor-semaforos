@@ -16,3 +16,25 @@ jobs:
       - name: Validar Docker Compose
         run: docker compose config --quiet
 
+      - name: Construir imagenes Docker
+        run: docker compose build
+
+      - name: Iniciar contenedores
+        run: docker compose up -d --wait --wait-timeout 120
+
+      - name: Verificar contenedores
+        run: docker compose ps
+
+      - name: Comprobar servidor web
+        run: curl --fail http://127.0.0.1:8080/
+
+      - name: Comprobar datos del simulador
+        run: curl --fail http://127.0.0.1:8080/data/estado.json
+
+      - name: Mostrar logs
+        if: always()
+        run: docker compose logs
+
+      - name: Detener servicios
+        if: always()
+        run: docker compose down
