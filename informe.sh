@@ -7,3 +7,6 @@ free -h
 
 echo "--- ESPACIO EN DISCO ---"
 df -h
+
+echo "--- INTERFACES DE RED ---"
+ip -br address show
