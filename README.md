@@ -18,3 +18,8 @@ de semaforos inteligentes.
 
 Fecha de inicio del proyecto: 16 de diciembre de 2026.
 
+## Cómo ejecutar el script
+
+```bash
+./informe.sh
+```
