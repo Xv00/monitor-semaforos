@@ -179,12 +179,13 @@ con pruebas automatizadas de integración continua.
 Proyecto de formación práctica en infraestructura,
 Cloud, DevOps y operaciones IT.
 
+
 ## Diagramas
 
 ### Componentes del proyecto
 
-![Componentes](documentacion/Infografía%20del%20monitoreo%20de%20semáforos.png)
+![Componentes](Documentacion/Infograf%C3%ADa%20del%20monitoreo%20de%20sem%C3%A1foros.png)
 
 ### Arquitectura: de Docker a AWS
 
-![Arquitectura](documentacion/Monitoreo%20de%20Semáforos_%20De%20Docker%20a%20AWS.png)
+![Arquitectura](Documentacion/Monitoreo%20de%20Sem%C3%A1foros_%20De%20Docker%20a%20AWS.png)
